@@ -9,7 +9,7 @@ been done here.
 ## install
 
 ```bash
-curl https://raw.githubusercontent.com/burke/minidev/master/install.sh | bash
+curl https://raw.githubusercontent.com/User1-Inc/Dev/master/install.sh | bash
 ```
 
 this writes minidev to ~/.local/minidev and sources it from your  .profile
